@@ -1,0 +1,11 @@
+---
+model: googleai/gemini-2.5-flash
+config:
+  temperature: 0.5
+input:
+  schema: QuestionIntent
+output:
+  schema: QuestionSubject
+---
+Find the subject of the following question:
+Question: {{question}}
